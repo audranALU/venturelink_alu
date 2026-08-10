@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "96863486458",
+    "project_id": "audran-792ca",
+    "storage_bucket": "audran-792ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96863486458:android:a86da529f46f1f04a42443",
+        "android_client_info": {
+          "package_name": "com.example.venturelink_alu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGzV9TeDHfupOI_3WMOKUqt1IApz4dqN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
